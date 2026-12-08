@@ -1,0 +1,10 @@
+Traffic_Level,avg_time,total_orders,,,,,Average Delivery Time by Traffic Level
+Moderate,91.1408,277,,,,,
+Low,74.5474,643,,,,,
+High,105.2714,70,,,,,
+Severe,104.1,10,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+"""Heavy trafficadds about30 minutes to delivery time""",,,,,,,
